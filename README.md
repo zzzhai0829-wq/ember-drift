@@ -1,8 +1,8 @@
 # Ember Drift
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-best%20arcade%20game-orange)](https://make.fun/bounty/best-arcade-game-20261201-2000)
-[![arcade](https://img.shields.io/badge/genre-arcade-blueviolet)](https://make.fun/bounty/best-arcade-game-20261201-2000)
-[![prize](https://img.shields.io/badge/prize-%2450%20places-gold)](https://make.fun/bounty/best-arcade-game-20261201-2000)
+[![make.fun](https://make.fun/badge/best-arcade-game-20261201-2000.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000)
+[![rank](https://make.fun/badge/best-arcade-game-20261201-2000/zzzhai0829-wq/ember-drift/rank.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000)
+[![reward](https://make.fun/badge/best-arcade-game-20261201-2000/zzzhai0829-wq/ember-drift/reward.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000)
 
 A paper lantern adrift in the night. **Ember Drift** is a complete arcade
 game that runs offline in a desktop browser from static files: steer Luma
